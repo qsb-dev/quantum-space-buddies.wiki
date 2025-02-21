@@ -8,5 +8,5 @@ For steamworks.net:
 1. copy from game folder into Lib folder
 
 For mirror weaver:
-1. copy from mirror github repo, replacing the existing files in `./MirrorWeaver/Weaver`
+1. copy from mirror github repo, replacing the existing files in ./MirrorWeaver/Weaver
 2. make sure to preserve any `// CHANGED` lines. these are things that were edited for QSB
