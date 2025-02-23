@@ -6,7 +6,7 @@ For [Mirror](https://github.com/MirrorNetworking/Mirror) and [UniTask](https://g
 3. build the project
 4. copy the appropriate dlls out of the Managed folder, replacing the existing ones in Lib
 
-For steamworks.net:
+For steamworks.net (copied into game folder for gamepass version, which doesn't have the dll):
 1. copy from game folder into Lib folder
 
 For mirror weaver:
