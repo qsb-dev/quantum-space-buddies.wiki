@@ -1,7 +1,7 @@
 # PlayerInfo
 ## Ready
 # WorldObject
-## Added and Ready
+## AllObjectsAdded and AllObjectsReady
 # WorldObjectManager
 # QSBNetworkBehaviour
 # QSBPatch
