@@ -17,6 +17,11 @@ public class TestPatches : QSBPatch
 	[HarmonyPatch(typeof(TypeToPatch), nameof(TypeToPatch.MethodToPatch))]
 	public static bool TypeToPatch_MethodToPatch(TypeToPatch __instance)
 	{
+		if (Remote)
+		{
+			return true;
+		}
+		
 		// do stuff
 		return false;
 	}
@@ -32,5 +37,8 @@ public class TestPatches : QSBPatch
 - `OnModStart` - Patches are applied as soon as the game loads, and are not unpatched.
 
 `PatchVendor` is an optional override. It lets you determine which vendors the patches are ran on, to let you patch vendor-specific classes.
+
+`Remote` can be used to check whether a patched method is being called "remotely" (from a message handler or player join/leave handler). Useful to prevent recursion when the patch sends messages that then call the patched method.
+
 # QSBMessage
 # QSBWorldObjectMessage
