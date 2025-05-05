@@ -27,7 +27,7 @@ If using the Steam version of Outer Wilds, you will need to create a file to all
 - Either turn on "Force Exe" in the mod manager, or run OuterWilds.exe directly.
 
 > [!IMPORTANT]
-> Make sure "Debug Mode" is off in the mod manager, or else the game will run without mods. This is a weird OWML bug, I have no idea why it happens.
+> Make sure "Debug Mode" is off in the mod manager, or else the game will sometimes run without mods. This is a weird OWML bug, I have no idea why it happens.
 
 # Building
 Simply build the solution normally. (`Build > Build Solution` or CTRL-SHIFT-B)
