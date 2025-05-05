@@ -26,6 +26,9 @@ If using the Steam version of Outer Wilds, you will need to create a file to all
 - In this file, write `753640` and save. This file will override some Steam DRM features and allow the game to be ran multiple times at once.
 - Either turn on "Force Exe" in the mod manager, or run OuterWilds.exe directly.
 
+> [!IMPORTANT]
+> Make sure "Debug Mode" is off in the mod manager, or else the game will run without mods. This is a weird OWML bug, I have no idea why it happens.
+
 # Building
 Simply build the solution normally. (`Build > Build Solution` or CTRL-SHIFT-B)
 
